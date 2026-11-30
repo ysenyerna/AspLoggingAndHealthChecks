@@ -1,0 +1,9 @@
+2026-11-30T13:07:32.1801795-06:00 [Information]: Now listening on: http://localhost:5233
+2026-11-30T13:07:32.1831833-06:00 [Information]: Application started. Press Ctrl+C to shut down.
+2026-11-30T13:07:32.1834729-06:00 [Information]: Hosting environment: Development
+2026-11-30T13:07:32.1835181-06:00 [Information]: Content root path: /home/ysen/Documents/asp/m14/OpsDemo
+2026-11-30T13:07:57.1750831-06:00 [Information]: Request on /, Response code: 200
+2026-11-30T13:08:05.4085309-06:00 [Information]: Request on /health, Response code: 200
+2026-11-30T13:08:05.8649717-06:00 [Information]: Request on /favicon.ico, Response code: 200
+2026-11-30T13:08:13.6808539-06:00 [Information]: Request on /health, Response code: 200
+2026-11-30T13:08:13.7499569-06:00 [Information]: Request on /favicon.ico, Response code: 200
